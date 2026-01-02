@@ -1,0 +1,74 @@
+Project Name: AI-Style Resume Skill Gap Analyzer (Frontend Only HTML,Tailwind CSS,JavaScript)
+
+Description:
+This project analyzes a user's resume against a job description to find matching and missing skills.
+It calculates a "Readiness Score" showing how well the resume matches the job requirements.
+It also allows the user to download a report of the analysis.
+
+How It Works:
+1. User Inputs:
+   - Paste the resume text into the "Resume" box.
+   - Paste the job description text into the "Job Description" box.
+
+2. Processing:
+   - JavaScript extracts words from both resume and job description.
+   - Compares job description skills with resume skills.
+   - Finds:
+       - Matching Skills (present in both)
+       - Missing Skills (present in job description but missing in resume)
+   - Calculates Readiness Score:
+       Readiness % = (Matching Skills / Total Job Skills) * 100
+
+3. Output:
+   - Displays matching skills as green badges.
+   - Displays missing skills as red badges.
+   - Shows the overall readiness score.
+   - User can download a text report with all results.
+
+Technologies / Languages Used:
+- HTML: For structure and input areas
+- Tailwind CSS: For professional, responsive styling
+- JavaScript: For processing text, analyzing skills, and generating results
+- Optional: Browser-based download (using JS Blob API)
+
+Project Features:
+- Fully frontend — no backend required
+- Responsive UI using Tailwind CSS
+- Skill badges for visual clarity
+- Readiness percentage calculation
+- Downloadable report feature
+- Can be used for any job description (Java, Python, Frontend, etc.)
+
+Use Case:
+- Helps job seekers analyze their resumes for skill gaps
+- Acts like a mini ATS (Applicant Tracking System)
+- Makes resumes stronger and interview-ready
+
+
+HTML (HyperText Markup Language)
+Creates the structure of the webpage
+Used for:
+Text areas (resume & job description input)
+Buttons (Analyze, Download Report)
+Result display section
+Example: <textarea>, <button>, <div>
+
+2️⃣ Tailwind CSS
+A utility-first CSS framework for styling
+Makes the UI professional, clean, and responsive without writing long custom CSS
+Used for:
+Colors, spacing, rounded corners, shadows, hover effects
+Layout styling (flex, grid, padding, margin)
+Example: class="bg-blue-500 hover:bg-blue-600 text-white rounded-lg"
+
+3️⃣ JavaScript
+
+Handles all the logic and interactivity
+Used for:
+Reading text input from resume & job description
+Comparing skills
+Calculating matching & missing skills
+Calculating Readiness Score
+
+Displaying results dynamically in the browser
+Generating downloadable report using Blob API

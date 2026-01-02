@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-gray-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Skill Gap Analyzer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+  <div class="bg-white shadow-xl rounded-xl p-6 max-w-4xl w-full">
+    <h1 class="text-3xl font-bold text-center mb-6 text-gray-800">Resume Skill Gap Analyzer</h1>
+
+    <!-- Resume Input -->
+    <div class="mb-4">
+      <label class="block font-semibold mb-2 text-gray-700">Paste Your Resume:</label>
+      <textarea id="resumeInput" rows="6" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400" placeholder="Paste your resume here"></textarea>
+    </div>
+
+    <!-- Job Description Input -->
+    <div class="mb-4">
+      <label class="block font-semibold mb-2 text-gray-700">Paste Job Description:</label>
+      <textarea id="jobInput" rows="6" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400" placeholder="Paste the job description here"></textarea>
+    </div>
+
+    <!-- Analyze Button -->
+    <div class="text-center mb-6">
+      <button onclick="analyzeSkills()" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-6 rounded-lg shadow-md transition">Analyze</button>
+      <button id="downloadBtn" onclick="downloadReport()" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-2 px-6 rounded-lg shadow-md transition ml-2 hidden">Download Report</button>
+    </div>
+
+    <!-- Result Section -->
+    <div id="result" class="space-y-4"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
